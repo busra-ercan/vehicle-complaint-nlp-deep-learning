@@ -1,7 +1,7 @@
 # From Driver Narrative to Faulty System
 ### NLP Classification of NHTSA Vehicle Complaints & Electrical Failure-Mode Analysis
 
-[[!(https://colab.research.google.com/drive/1UL3y_3kRCwIcEHY6-KtCVb-1NSph9hSt#scrollTo=iOmo_J8G46Sy)]
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1UL3y_3kRCwIcEHY6-KtCVb-1NSph9hSt)
 
 **[English](#english) | [Türkçe](#türkçe)**
 
